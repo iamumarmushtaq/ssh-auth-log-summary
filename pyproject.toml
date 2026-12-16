@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-auth-log-summary"
+version = "0.1.0"
+description = "Summarise OpenSSH auth logs and flag brute force, fail-then-success logins and root logins."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["ssh", "openssh", "log-analysis", "brute-force-detection", "blue-team"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/ssh-auth-log-summary"
+
+[project.scripts]
+ssh-auth-log-summary = "ssh_auth_log_summary:main"
+
+[tool.setuptools]
+py-modules = ["ssh_auth_log_summary"]

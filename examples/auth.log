@@ -1,0 +1,90 @@
+Dec 14 08:55:01 web-01 CRON[3901]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:57:12 web-01 sshd[4023]: Accepted publickey for alice from 192.0.2.10 port 50122 ssh2: ED25519 SHA256:q9k1zDemoFingerprintNotReal0000000000000000
+Dec 14 08:57:12 web-01 systemd-logind[612]: New session 41 of user alice.
+Dec 14 08:59:02 web-01 sshd[4035]: Invalid user admin from 203.0.113.77 port 55875
+Dec 14 08:59:03 web-01 sshd[4035]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 08:59:03 web-01 sshd[4035]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 08:59:05 web-01 sshd[4035]: Failed password for invalid user admin from 203.0.113.77 port 55875 ssh2
+Dec 14 08:59:06 web-01 sshd[4035]: Connection closed by invalid user admin 203.0.113.77 port 55875 [preauth]
+Dec 14 08:59:32 web-01 sshd[4042]: Invalid user admin from 203.0.113.77 port 36168
+Dec 14 08:59:33 web-01 sshd[4042]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 08:59:33 web-01 sshd[4042]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 08:59:35 web-01 sshd[4042]: Failed password for invalid user admin from 203.0.113.77 port 36168 ssh2
+Dec 14 08:59:36 web-01 sshd[4042]: Connection closed by invalid user admin 203.0.113.77 port 36168 [preauth]
+Dec 14 09:00:42 web-01 sshd[4082]: Invalid user oracle from 203.0.113.77 port 33801
+Dec 14 09:00:43 web-01 sshd[4082]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:00:43 web-01 sshd[4082]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:00:45 web-01 sshd[4082]: Failed password for invalid user oracle from 203.0.113.77 port 33801 ssh2
+Dec 14 09:00:46 web-01 sshd[4082]: Connection closed by invalid user oracle 203.0.113.77 port 33801 [preauth]
+Dec 14 09:02:10 web-01 sshd[4098]: Invalid user test from 203.0.113.77 port 32457
+Dec 14 09:02:11 web-01 sshd[4098]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:02:11 web-01 sshd[4098]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:02:13 web-01 sshd[4098]: Failed password for invalid user test from 203.0.113.77 port 32457 ssh2
+Dec 14 09:02:14 web-01 sshd[4098]: Connection closed by invalid user test 203.0.113.77 port 32457 [preauth]
+Dec 14 09:02:45 web-01 sshd[4128]: Invalid user ubuntu from 203.0.113.77 port 57405
+Dec 14 09:02:46 web-01 sshd[4128]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:02:46 web-01 sshd[4128]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:02:48 web-01 sshd[4128]: Failed password for invalid user ubuntu from 203.0.113.77 port 57405 ssh2
+Dec 14 09:02:49 web-01 sshd[4128]: Connection closed by invalid user ubuntu 203.0.113.77 port 57405 [preauth]
+Dec 14 09:03:17 web-01 sshd[4146]: Invalid user postgres from 203.0.113.77 port 35944
+Dec 14 09:03:18 web-01 sshd[4146]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:03:18 web-01 sshd[4146]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:03:20 web-01 sshd[4146]: Failed password for invalid user postgres from 203.0.113.77 port 35944 ssh2
+Dec 14 09:03:21 web-01 sshd[4146]: Connection closed by invalid user postgres 203.0.113.77 port 35944 [preauth]
+Dec 14 09:04:51 web-01 sshd[4176]: Invalid user git from 203.0.113.77 port 33873
+Dec 14 09:04:52 web-01 sshd[4176]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:04:52 web-01 sshd[4176]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:04:54 web-01 sshd[4176]: Failed password for invalid user git from 203.0.113.77 port 33873 ssh2
+Dec 14 09:04:55 web-01 sshd[4176]: Connection closed by invalid user git 203.0.113.77 port 33873 [preauth]
+Dec 14 09:05:30 web-01 sshd[4193]: Invalid user pi from 203.0.113.77 port 34054
+Dec 14 09:05:31 web-01 sshd[4193]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:05:31 web-01 sshd[4193]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:05:33 web-01 sshd[4193]: Failed password for invalid user pi from 203.0.113.77 port 34054 ssh2
+Dec 14 09:05:34 web-01 sshd[4193]: Connection closed by invalid user pi 203.0.113.77 port 34054 [preauth]
+Dec 14 09:06:44 web-01 sshd[4199]: Invalid user user from 203.0.113.77 port 44488
+Dec 14 09:06:45 web-01 sshd[4199]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:06:45 web-01 sshd[4199]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:06:47 web-01 sshd[4199]: Failed password for invalid user user from 203.0.113.77 port 44488 ssh2
+Dec 14 09:06:48 web-01 sshd[4199]: Connection closed by invalid user user 203.0.113.77 port 44488 [preauth]
+Dec 14 09:07:13 web-01 sshd[4237]: Invalid user ftpuser from 203.0.113.77 port 38727
+Dec 14 09:07:14 web-01 sshd[4237]: pam_unix(sshd:auth): check pass; user unknown
+Dec 14 09:07:14 web-01 sshd[4237]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77
+Dec 14 09:07:16 web-01 sshd[4237]: Failed password for invalid user ftpuser from 203.0.113.77 port 38727 ssh2
+Dec 14 09:07:17 web-01 sshd[4237]: Connection closed by invalid user ftpuser 203.0.113.77 port 38727 [preauth]
+Dec 14 09:08:14 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:16 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:19 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:21 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:24 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:26 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:29 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:31 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:34 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:36 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:39 web-01 sshd[4266]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Dec 14 09:08:41 web-01 sshd[4266]: Failed password for root from 203.0.113.77 port 51515 ssh2
+Dec 14 09:08:44 web-01 sshd[4266]: error: maximum authentication attempts exceeded for root from 203.0.113.77 port 51515 ssh2 [preauth]
+Dec 14 09:08:44 web-01 sshd[4266]: Disconnecting authenticating user root 203.0.113.77 port 51515: Too many authentication failures [preauth]
+Dec 14 09:31:44 web-01 sshd[4278]: Connection closed by 203.0.113.5 port 40112 [preauth]
+Dec 14 09:48:03 web-01 sshd[4315]: Invalid user support from 203.0.113.5 port 40310
+Dec 14 09:48:05 web-01 sshd[4315]: Failed password for invalid user support from 203.0.113.5 port 40310 ssh2
+Dec 14 09:48:07 web-01 sshd[4315]: Failed password for invalid user support from 203.0.113.5 port 40310 ssh2
+Dec 14 09:48:08 web-01 sshd[4315]: Received disconnect from 203.0.113.5 port 40310:11: Bye Bye [preauth]
+Dec 14 10:10:02 web-01 sshd[4325]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:10:04 web-01 sshd[4325]: Failed password for deploy from 198.51.100.23 port 62200 ssh2
+Dec 14 10:10:09 web-01 sshd[4325]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:10:11 web-01 sshd[4325]: Failed password for deploy from 198.51.100.23 port 62201 ssh2
+Dec 14 10:10:15 web-01 sshd[4325]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:10:17 web-01 sshd[4325]: Failed password for deploy from 198.51.100.23 port 62202 ssh2
+Dec 14 10:11:01 web-01 sshd[4364]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:11:03 web-01 sshd[4364]: Failed password for deploy from 198.51.100.23 port 62203 ssh2
+Dec 14 10:11:08 web-01 sshd[4364]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:11:10 web-01 sshd[4364]: Failed password for deploy from 198.51.100.23 port 62204 ssh2
+Dec 14 10:11:14 web-01 sshd[4364]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.23  user=deploy
+Dec 14 10:11:16 web-01 sshd[4364]: Failed password for deploy from 198.51.100.23 port 62205 ssh2
+Dec 14 10:12:40 web-01 sshd[4386]: Accepted password for deploy from 198.51.100.23 port 62291 ssh2
+Dec 14 10:12:40 web-01 sshd[4386]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec 14 11:05:19 web-01 sshd[4424]: Accepted password for root from 192.0.2.44 port 53210 ssh2
+Dec 14 11:05:19 web-01 sshd[4424]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:17:00 web-01 CRON[5120]: pam_unix(cron:session): session closed for user root
+Dec 14 12:02:51 web-01 sshd[4438]: Accepted publickey for alice from 192.0.2.10 port 50388 ssh2: ED25519 SHA256:q9k1zDemoFingerprintNotReal0000000000000000
